@@ -1,37 +1,40 @@
-﻿# Scooter Utilities [![starline](https://raw.githubusercontent.com/ScottKirvan/ScooterUtils/refs/heads/starlines/ScottKirvan/ScooterUtils/starline.svg)](https://github.com/qoomon/starlines)
+# Scooter Utilities [![starline](https://raw.githubusercontent.com/ScottKirvan/ScooterUtils/refs/heads/starlines/ScottKirvan/ScooterUtils/starline.svg)](https://github.com/qoomon/starlines)
+
+Scooter Utilities is an Unreal Engine editor plugin that bundles essential quality-of-life tools for artists and developers. Quickly navigate to disk files, restart/reload your projects with a single click, and keep important settings persistent between editor sessions
+
+<img src="https://img.shields.io/github/contributors/ScottKirvan/ScooterUtils" alt="contributors" /> <img src="https://img.shields.io/github/last-commit/ScottKirvan/ScooterUtils" alt="last update" /> <img src="https://img.shields.io/github/forks/ScottKirvan/ScooterUtils" alt="forks" /> <img src="https://img.shields.io/github/stars/ScottKirvan/ScooterUtils" alt="stars" /> <img src="https://img.shields.io/github/issues/ScottKirvan/ScooterUtils" alt="open issues" /> <img src="https://img.shields.io/github/license/ScottKirvan/ScooterUtils.svg" alt="license" /> <!--<img src="https://img.shields.io/discord/704680098577514527?style=flat-square&label=%F0%9F%92%AC%20discord&color=00ACD7">--> <img src="https://img.shields.io/discord/1052011377415438346?style=flat-square&label=discord&color=00ACD7">
+
+## Table of contents
+
+- [Key Features](#key-features)
+- [Repo Layout](#repo-layout)
+
+---
+
 <div align="center">
 
   <img src="assets/media/logo2.png" alt="logo" width="200" height="auto" />
     <h1><a href="https://github.com/ScottKirvan/ScooterUtils">ScottKirvan/ScooterUtils</a></h1>
   <h3>Your Swiss Army Knife of editor tools for Unreal Engine</h3>
-  
-  
+
 <!-- Badges -->
 <p>
   <a href="https://github.com/ScottKirvan/ScooterUtils/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/ScottKirvan/ScooterUtils" alt="contributors" />
   </a>
   <a href="">
-    <img src="https://img.shields.io/github/last-commit/ScottKirvan/ScooterUtils" alt="last update" />
   </a>
   <a href="https://github.com/ScottKirvan/ScooterUtils/network/members">
-    <img src="https://img.shields.io/github/forks/ScottKirvan/ScooterUtils" alt="forks" />
   </a>
   <a href="https://github.com/ScottKirvan/ScooterUtils/stargazers">
-    <img src="https://img.shields.io/github/stars/ScottKirvan/ScooterUtils" alt="stars" />
   </a>
   <a href="https://github.com/ScottKirvan/ScooterUtils/issues/">
-    <img src="https://img.shields.io/github/issues/ScottKirvan/ScooterUtils" alt="open issues" />
   </a>
   <a href="https://github.com/ScottKirvan/ScooterUtils/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/github/license/ScottKirvan/ScooterUtils.svg" alt="license" />
   </a>
   <a href="https://discord.gg/TN6XJSNK5Y">
-    <!--<img src="https://img.shields.io/discord/704680098577514527?style=flat-square&label=%F0%9F%92%AC%20discord&color=00ACD7">-->
-    <img src="https://img.shields.io/discord/1052011377415438346?style=flat-square&label=discord&color=00ACD7">
   </a>
 </p>
-   
+
 <h4>
     <a href="https://tinyurl.com/3vf7whyd">View Demo</a>
   <span> · </span>
@@ -170,9 +173,14 @@ Credits
 - This blog post on [custom project settings](http://www.mov-eax-rgb.net/blog/custom-settings-object/) is short, but it saved me when I got stuck.
 - Huge thanks to the Unreal team! I had only been learning Unreal for a little over a month when I first wrote this. Epic's training material is outstanding, and the sheer amount of material available, from Epic and from end users, artists, and programmers, is unlike anything I've ever experienced in the industry.
 
-Project Link:  [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils)  
-[CHANGELOG](notes/CHANGELOG.md)  
+Project Link:  [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils)
+[CHANGELOG](notes/CHANGELOG.md)
 [TODO](notes/TODO.md)
 
+## Contributing
 
+Open an issue before a large change.
 
+## License
+
+`BSD-3-Clause` — see [LICENSE](LICENSE), which is the original licence and has not been modified.

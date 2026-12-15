@@ -152,3 +152,7 @@ Feel free to open an issue or reach out via:
 - [Discord](https://discord.gg/TN6XJSNK5Y)
 
 Thank you for your contributions!
+
+## Maintainer
+
+This repository is maintained by [@code-by-aisha](https://github.com/code-by-aisha).
